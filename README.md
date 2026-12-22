@@ -34,7 +34,7 @@ On your own servers, three things stop this kind of guessing: a delay or a lock 
 
 Password Cracking is by [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait who leads security architecture at one of the largest financial institutions in the country and chairs cybersecurity risk committees in the financial sector in Kuwait and the Arabian Gulf.
 
-Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). When one of these services stops taking a password alone, that is written next to its line, and the example in the book is brought up to date. It adds:
+Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). When one of these services stops taking a password alone, that is written next to its line, so the book does not use it as an example of guessing. It adds:
 
 - Ten services where passwords get guessed, from SSH to Remote Desktop (chapter 6, Identity, Access and National Digital Identity)
 - An exercise on a server of your own: guess a password with account lockout off, then on, and compare what the log shows (chapter 20, Offensive Security and Assurance)
@@ -53,7 +53,7 @@ Its information is used to update his textbook, [Cybersecurity in the Gulf](http
 
 تستخدم معلومات الأداة في تحديث كتابه [«المرجع الخليجي الشامل في الأمن السيبراني»](https://gulfcyber.3li.info/).
 
-حين تتوقف خدمة من هذه الخدمات عن قبول كلمة المرور وحدها يكتب ذلك عند أمرها، ثم يحدث مثالها في الكتاب.
+إذا توقفت خدمة عن قبول كلمة المرور وحدها كتب ذلك عند أمرها، فلا يضرب بها الكتاب مثلا على التخمين.
 
 - الخدمات العشر التي يجرب عليها تخمين كلمات المرور، من SSH إلى سطح المكتب البعيد (الفصل 2، التهديدات والمهاجمون)
 - تمرين على خادم تملكه، تخمن فيه كلمة المرور قبل تفعيل قفل الحساب ثم بعده، وتقارن ما يظهر في السجل (الفصل 6، الهوية والمصادقة وإدارة الصلاحيات)
