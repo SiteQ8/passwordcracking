@@ -19,9 +19,9 @@ They are for learning, and for systems you own or have written permission to tes
 |---|---|---|
 | [Hydra](Hydra) | Thirteen commands, each with a few words on what it tries | Open it, copy a line, and put the address of your own test machine in place of `$ip` |
 
-Hydra and the lists of names and passwords are not in this repository. The `rockyou.txt` list that three of the lines name comes with Kali.
+Hydra and the lists of names and passwords are not in this repository. Five of the lines name a list that comes with Kali in `/usr/share/wordlists`, either `rockyou.txt`, which has to be unpacked first, or `nmap.lst`.
 
-Three lines are not complete. The SSH line on port 22 has no user name after `-l`, and the POP3 and SMTP lines name a list at `/usr/share/wordlistsnmap.lst`, a path that has lost a slash after `wordlists`.
+`USERNAME`, in three of the lines, stands for an account on your test machine.
 
 ## What stops it
 
