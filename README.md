@@ -1,13 +1,12 @@
-<!-- logo -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="about/logo-dark.svg">
-    <img src="about/logo.svg" height="84" alt="Password Cracking">
-  </picture>
-</p>
-<!-- /logo -->
+# <img src="about/mark.svg" width="36" height="36" alt="" align="center"> Password Cracking
 
-# Password Cracking
+<!-- film -->
+![Ten seconds of the notes at work: seven words are tried on a login in the lab and the seventh gets in, then a lock is added and even the right word is refused](about/flow.gif)
+
+Hydra commands for ten services in your lab, and what stops the guessing on each.
+
+**[How it works](https://github.3li.info/passwordcracking/)** | [بالعربية](#بالعربية)
+<!-- /film -->
 
 Notes on `hydra`, a program that takes names and passwords from a list and tries them on a login until one is let in. They hold thirteen commands for ten kinds of service: SNMP, FTP, SSH, POP3, SMTP, a page behind a browser login, Remote Desktop, SMB, a WordPress form and LDAP.
 
@@ -28,35 +27,31 @@ Hydra and the lists of names and passwords are not in this repository. Five of t
 On your own servers, three things stop this kind of guessing: a delay or a lock after a few failures, a second factor, and keys instead of passwords for SSH.
 
 <!-- about -->
-## The author and the book
+## In my textbook
 
-<a href="https://cyberingulf.3li.info/"><img src="about/books-en.webp" width="360" align="right" alt="The two books standing side by side, the English textbook in front and the Arabic reference behind it"></a>
+<a href="https://cyberingulf.3li.info/"><img src="about/books-en.webp" width="280" align="right" alt="The two books standing side by side, the English textbook in front and the Arabic reference behind it"></a>
 
-Password Cracking is by [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait who leads security architecture at one of the largest financial institutions in the country and chairs cybersecurity risk committees in the financial sector in Kuwait and the Arabian Gulf.
+Chapter 6 of my textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/), goes through the ten services where passwords get guessed. Chapter 20 has the exercise: guess on a server of your own with the lock off, then on, and compare what the log shows.
 
-Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). When one of these services stops taking a password alone, that is written next to its line, so the book does not use it as an example of guessing. It adds:
-
-- Ten services where passwords get guessed, from SSH to Remote Desktop (chapter 6, Identity, Access and National Digital Identity)
-- An exercise on a server of your own: guess a password with account lockout off, then on, and compare what the log shows (chapter 20, Offensive Security and Assurance)
+Password Cracking is the work of [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait. [My other tools](https://github.3li.info/)
 
 <br clear="both">
 
 <div dir="rtl">
 
-## عن الأداة والكتاب
+## بالعربية
 
-<a href="https://gulfcyber.3li.info/"><img src="about/books-ar.webp" width="360" align="left" alt="الكتابان واقفان جنبا إلى جنب، المرجع العربي في الأمام والكتاب الإنجليزي خلفه"></a>
+<!-- film-ar -->
+أوامر Hydra لعشر خدمات في مختبرك، وما يوقف التخمين على كل منها.
 
-&rlm;Password Cracking ورقة ملاحظات عن Hydra، وهو برنامج يجرب كلمات المرور واحدة بعد أخرى على خدمة تطلب الدخول، وفيها 13 أمرا لعشر خدمات.
+**[شرحها](https://github.3li.info/passwordcracking/ar/)**
+<!-- /film-ar -->
 
-الأداة من إعداد [علي العنزي](https://3li.info)، وهو مهندس وقيادي في أمن المعلومات يقود هندسة الأمن في إحدى كبرى المؤسسات المالية في الكويت، ويرأس لجانا لمخاطر الأمن السيبراني في القطاع المالي في الكويت والخليج العربي.
+<a href="https://gulfcyber.3li.info/"><img src="about/books-ar.webp" width="280" align="left" alt="الكتابان واقفان جنبا إلى جنب، المرجع العربي في الأمام والكتاب الإنجليزي خلفه"></a>
 
-تستخدم معلومات الأداة في تحديث كتابه [«المرجع الخليجي الشامل في الأمن السيبراني»](https://gulfcyber.3li.info/).
+يمر الفصل الثاني من كتابي [«المرجع الخليجي الشامل في الأمن السيبراني»](https://gulfcyber.3li.info/) على الخدمات العشر التي تخمن فيها كلمات المرور، وفي الفصل السادس تمرين على خادم تملكه، تخمن فيه والقفل معطل ثم تخمن وهو يعمل، وتقارن ما يظهر في السجل.
 
-إذا توقفت خدمة عن قبول كلمة المرور وحدها كتب ذلك عند أمرها، فلا يضرب بها الكتاب مثلا على التخمين.
-
-- الخدمات العشر التي يجرب عليها تخمين كلمات المرور، من SSH إلى سطح المكتب البعيد (الفصل 2، التهديدات والمهاجمون)
-- تمرين على خادم تملكه، تخمن فيه كلمة المرور قبل تفعيل قفل الحساب ثم بعده، وتقارن ما يظهر في السجل (الفصل 6، الهوية والمصادقة وإدارة الصلاحيات)
+&rlm;Password Cracking من عمل [علي العنزي](https://3li.info)، وهو مهندس وقيادي في أمن المعلومات في الكويت، و[هذه بقية أدواتي](https://github.3li.info/ar/).
 
 <br clear="both">
 
